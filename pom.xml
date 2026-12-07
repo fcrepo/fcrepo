@@ -26,7 +26,7 @@
     <!-- Dependency version properties -->
     <activemq.version>6.4.0</activemq.version>
     <artemis.version>2.57.0</artemis.version>
-    <aws.sdk.version>2.59.11</aws.sdk.version>
+    <aws.sdk.version>2.60.0</aws.sdk.version>
     <aws.crt.version>0.50.2</aws.crt.version>
     <caffeine.version>3.3.1</caffeine.version>
     <commons-codec.version>1.23.0</commons-codec.version>
@@ -64,7 +64,7 @@
     <jackson2.annotations.version>2.23</jackson2.annotations.version>
     <jena.version>5.5.0</jena.version>
     <jersey.version>3.1.11</jersey.version>
-    <jetty.version>12.1.15</jetty.version>
+    <jetty.version>12.1.16</jetty.version>
     <jsonld.version>0.13.6</jsonld.version>
     <logback.version>1.6.8</logback.version>
     <maven.changelog.version>3.0.0-M2</maven.changelog.version>
@@ -80,7 +80,7 @@
     <spring.version>6.2.19</spring.version>
     <titanium.version>1.7.0</titanium.version>
     <xerces.version>2.12.2</xerces.version>
-    <velocity.version>2.4.1</velocity.version>
+    <velocity.version>2.5</velocity.version>
     <!-- JDBC dependencies -->
     <postgresql.version>42.7.15</postgresql.version>
     <mariadb.version>3.5.9</mariadb.version>
@@ -849,7 +849,7 @@
         <plugin>
           <groupId>io.github.git-commit-id</groupId>
           <artifactId>git-commit-id-maven-plugin</artifactId>
-          <version>10.0.1</version>
+          <version>10.0.2</version>
         </plugin>
       </plugins>
     </pluginManagement>
