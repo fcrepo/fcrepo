@@ -54,7 +54,7 @@
     <resources.plugin.version>3.5.0</resources.plugin.version>
     <scm-provider-gitexe.plugin.version>2.2.1</scm-provider-gitexe.plugin.version>
     <site.plugin.version>3.22.0</site.plugin.version>
-    <source.plugin.version>3.4.0</source.plugin.version>
+    <source.plugin.version>3.5.0</source.plugin.version>
     <surefire.plugin.version>3.7.0</surefire.plugin.version>
     <versions.plugin.version>2.26.0</versions.plugin.version>
     <!-- jacoco and sonar configuration -->
